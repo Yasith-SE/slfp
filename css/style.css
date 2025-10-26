@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* CSS Document */
+.body
+ {
+    background-image:  url(img/backgroundmain.png);
+  }
+.con{
+    margin: 10px;
+    
+}
+
+.navbar-default .navbar-nav>.active>a {
+    background-color:  #0c2d48;
+    color: #ffffff;
+}
+
+/* This will add a light blue color to the menu items on mouse hover */
+.navbar-default .navbar-nav>.active>a:hover, .navbar-default .navbar-nav>li>a:hover,
+.navbar-default .navbar-nav>.open>a,
+.navbar-default .navbar-nav>.open>a:focus,
+ .navbar-default .navbar-nav>.open>a:hover,
+.dropdown-menu>li>a:hover {
+    background-color:  #145da0;
+    color: #ffffff;
+}
+
+
+

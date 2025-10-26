@@ -1,0 +1,27 @@
+Body {
+  min-height: 100vh;
+}
+            
+.my-formcontainer{
+  width: 800px;
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+}
+.contact-form{
+  max-width: 700px;
+  margin-right: 50px;
+}    
+.error {
+color: #DC143C;
+font-weight: 400;
+display: block;
+padding: 6px 0 0;
+font-size: 14px;
+margin-bottom: 0px !important;
+}
+.form-control.error {
+border-color: #DC143C;
+padding: .375rem .75rem;
+}
+       

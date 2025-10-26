@@ -1,0 +1,8 @@
+body{
+    background-image:url(bg.png);
+}
+.container{
+    background-color:rgb(0,0,0,0.5);
+    width:1000px;
+    height: 350px;
+}
